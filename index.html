@@ -631,8 +631,8 @@
     </script>
 <script>
 (function () {
-    const folders = ['LKTravel', 'LK%20Travel', './LKTravel', './LK%20Travel', '../LKTravel', '../LK%20Travel'];
-    const exts = ['png', 'jpg', 'jpeg', 'webp', 'PNG', 'JPG'];
+    const folders = ['LKTravel'];
+    const exts = ['png'];
 
     document.querySelectorAll('img.lk-portfolio-img').forEach((img) => {
         const bases = (img.dataset.bases || '').split(',').map(s => s.trim()).filter(Boolean);
