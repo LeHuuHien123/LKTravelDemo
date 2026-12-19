@@ -3,14 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LKTravel & Events | Event - Team Building - Visa & Passport</title>
-    <!-- Tải Tailwind CSS -->
+    <title>LK Travel & Events | Event - Team Building - Visa & Passport</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Tải Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- Tải Font Awesome cho các biểu tượng -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script>
         tailwind.config = {
@@ -34,7 +31,6 @@
         }
     </script>
     <style>
-        /* Vùng CSS tùy chỉnh gọn gàng - dễ dàng thêm hiệu ứng animation sau này */
         .gold-text-gradient {
             background: linear-gradient(135deg, #FDE047 0%, #F59E0B 50%, #D97706 100%);
             -webkit-background-clip: text;
@@ -57,7 +53,6 @@
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-amber-100 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                <!-- Logo LK -->
                 <a href="#home" class="flex items-center space-x-3 group">
                     <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-lk-gold via-lk-amber to-lk-brown flex items-center justify-center shadow-md">
                         <span class="text-white font-black text-2xl tracking-tighter italic">LK</span>
@@ -68,7 +63,6 @@
                     </div>
                 </a>
 
-                <!-- Menu Desktop -->
                 <nav class="hidden lg:flex items-center space-x-7 text-sm font-semibold text-gray-700">
                     <a href="#home" class="hover:text-lk-orange transition-colors">Trang chủ</a>
                     <a href="#core-values" class="hover:text-lk-orange transition-colors">Về LK</a>
@@ -78,7 +72,6 @@
                     <a href="#contact" class="hover:text-lk-orange transition-colors">Liên hệ</a>
                 </nav>
 
-                <!-- Nút CTA Hotline -->
                 <div class="hidden sm:flex items-center">
                     <a href="tel:0859505456" class="inline-flex items-center gap-2 bg-gradient-to-r from-lk-orange to-lk-amber hover:from-lk-brown hover:to-lk-orange text-white font-bold px-5 py-2.5 rounded-full shadow-md transition-all duration-200">
                         <i class="fa-solid fa-phone-volume"></i>
@@ -86,14 +79,12 @@
                     </a>
                 </div>
 
-                <!-- Nút Menu Mobile -->
                 <button id="mobile-menu-btn" aria-label="Mở menu" class="lg:hidden p-2.5 rounded-xl text-lk-dark hover:bg-amber-50 focus:outline-none">
                     <i class="fa-solid fa-bars text-2xl"></i>
                 </button>
             </div>
         </div>
 
-        <!-- Menu Mobile Dropdown -->
         <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-amber-100 shadow-lg">
             <div class="px-4 py-4 space-y-2 flex flex-col font-semibold text-gray-700">
                 <a href="#home" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-amber-50 hover:text-lk-orange">Trang chủ</a>
@@ -110,44 +101,37 @@
         </div>
     </header>
 
+    <!-- 2. HERO SECTION -->
     <section id="home" class="hero-bg text-white relative overflow-hidden">
-        <!-- Video nền lặp lại liên tục -->
-        <video id="hero-bg-video" autoplay muted loop playsinline preload="auto"
-            poster="LKTravel/a.png"
-            class="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none">
+        <video id="hero-bg-video" autoplay muted loop playsinline preload="metadata"
+               poster="LKTravel/a.png"
+               class="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none">
             <source src="intro.mp4" type="video/mp4">
         </video>
-        <!-- Lớp phủ tối giúp chữ vàng/trắng nổi bật và dễ đọc -->
-        <div class="absolute inset-0 bg-gradient-to-br from-[#270606]/85 via-[#450A0A]/75 to-[#7C2D12]/70 z-0 pointer-events-none"></div>
 
-        <!-- Họa tiết nền mờ tinh tế -->
+        <div class="absolute inset-0 bg-gradient-to-br from-[#270606]/85 via-[#450A0A]/75 to-[#7C2D12]/70 z-0 pointer-events-none"></div>
         <div class="absolute inset-0 opacity-10 pointer-events-none z-0" style="background-image: radial-gradient(#FDE047 1px, transparent 1px); background-size: 28px 28px;"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 lg:py-32 relative z-10">
             <div class="max-w-4xl mx-auto text-center">
-                <!-- Huy hiệu slogan phụ -->
                 <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-semibold mb-6">
                     <i class="fa-solid fa-globe"></i>
                     <span>Khám phá thế giới - Kết nối hành trình</span>
                 </div>
 
-                <!-- Tiêu đề chính -->
                 <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight mb-5">
                     <span class="gold-text-gradient block">LK EVENT - TEAM BUILDING</span>
                     <span class="text-white block mt-1">&amp; TRAVEL</span>
                 </h1>
 
-                <!-- Slogan nổi bật -->
                 <p class="text-xl sm:text-2xl font-bold text-amber-300 italic tracking-wide mb-6">
                     "Kiến Tạo - Kết Nối - Đẳng Cấp"
                 </p>
 
-                <!-- Mô tả ngắn -->
                 <p class="text-base sm:text-lg text-amber-50/90 max-w-3xl mx-auto leading-relaxed mb-10">
                     Chuyên Tổ Chức – Thực Hiện – Thiết Kế Theo Yêu Cầu – Cung Cấp MC Chuyên Nghiệp – Các Hạng Mục Vinh Danh và Du Lịch.
                 </p>
 
-                <!-- 2 nút hành động -->
                 <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
                     <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-lk-gold via-lk-amber to-lk-orange hover:brightness-110 text-lk-dark font-extrabold px-8 py-4 rounded-full shadow-lg text-base transition-all">
                         <i class="fa-solid fa-paper-plane"></i>
@@ -162,11 +146,10 @@
         </div>
     </section>
 
-    <!-- 3. CAM KẾT GIÁ TRỊ CỐT LÕI (4 CỘT) -->
+    <!-- 3. CAM KẾT GIÁ TRỊ CỐT LÕI -->
     <section id="core-values" class="bg-lk-cream py-12 border-b border-amber-200/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Cột 1 -->
                 <div class="bg-white p-6 rounded-2xl border border-amber-100 shadow-sm flex items-center gap-4">
                     <div class="w-14 h-14 rounded-xl bg-amber-100 text-lk-amber flex items-center justify-center shrink-0 text-2xl">
                         <i class="fa-solid fa-shield-halved"></i>
@@ -176,7 +159,6 @@
                         <p class="text-sm text-gray-600 font-medium">Chuyên Nghiệp</p>
                     </div>
                 </div>
-                <!-- Cột 2 -->
                 <div class="bg-white p-6 rounded-2xl border border-amber-100 shadow-sm flex items-center gap-4">
                     <div class="w-14 h-14 rounded-xl bg-orange-100 text-lk-orange flex items-center justify-center shrink-0 text-2xl">
                         <i class="fa-solid fa-handshake"></i>
@@ -186,7 +168,6 @@
                         <p class="text-sm text-gray-600 font-medium">Hỗ Trợ 24/7</p>
                     </div>
                 </div>
-                <!-- Cột 3 -->
                 <div class="bg-white p-6 rounded-2xl border border-amber-100 shadow-sm flex items-center gap-4">
                     <div class="w-14 h-14 rounded-xl bg-amber-100 text-lk-amber flex items-center justify-center shrink-0 text-2xl">
                         <i class="fa-solid fa-bolt"></i>
@@ -196,7 +177,6 @@
                         <p class="text-sm text-gray-600 font-medium">Nhanh Gọn</p>
                     </div>
                 </div>
-                <!-- Cột 4 -->
                 <div class="bg-white p-6 rounded-2xl border border-amber-100 shadow-sm flex items-center gap-4">
                     <div class="w-14 h-14 rounded-xl bg-orange-100 text-lk-orange flex items-center justify-center shrink-0 text-2xl">
                         <i class="fa-solid fa-award"></i>
@@ -220,7 +200,6 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Card 1 -->
                 <div class="p-7 rounded-2xl bg-lk-cream border border-amber-200/70 hover:shadow-md transition-shadow flex flex-col">
                     <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-lk-gold to-lk-orange text-white flex items-center justify-center text-2xl mb-5 shadow-sm">
                         <i class="fa-solid fa-people-group"></i>
@@ -231,7 +210,6 @@
                     </p>
                 </div>
 
-                <!-- Card 2 -->
                 <div class="p-7 rounded-2xl bg-lk-cream border border-amber-200/70 hover:shadow-md transition-shadow flex flex-col">
                     <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-lk-amber to-lk-brown text-white flex items-center justify-center text-2xl mb-5 shadow-sm">
                         <i class="fa-solid fa-trophy"></i>
@@ -242,7 +220,6 @@
                     </p>
                 </div>
 
-                <!-- Card 3 -->
                 <div class="p-7 rounded-2xl bg-lk-cream border border-amber-200/70 hover:shadow-md transition-shadow flex flex-col">
                     <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-lk-gold to-lk-amber text-white flex items-center justify-center text-2xl mb-5 shadow-sm">
                         <i class="fa-solid fa-microphone-lines"></i>
@@ -253,7 +230,6 @@
                     </p>
                 </div>
 
-                <!-- Card 4 -->
                 <div class="p-7 rounded-2xl bg-lk-cream border border-amber-200/70 hover:shadow-md transition-shadow flex flex-col">
                     <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-lk-orange to-lk-brown text-white flex items-center justify-center text-2xl mb-5 shadow-sm">
                         <i class="fa-solid fa-ring"></i>
@@ -271,7 +247,6 @@
     <section class="py-16 bg-lk-cream border-y border-amber-200/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
-                <!-- Khối 1: Dịch vụ Du lịch, Nhà hàng, Khách sạn -->
                 <div class="bg-white rounded-3xl p-8 md:p-10 border border-amber-200/80 shadow-sm flex flex-col justify-between">
                     <div>
                         <div class="inline-flex items-center gap-2 text-lk-orange font-bold text-sm uppercase tracking-wider mb-4">
@@ -294,7 +269,6 @@
                     </a>
                 </div>
 
-                <!-- Khối 2: Vé máy bay nội địa & quốc tế -->
                 <div class="bg-white rounded-3xl p-8 md:p-10 border border-amber-200/80 shadow-sm flex flex-col justify-between">
                     <div>
                         <div class="inline-flex items-center gap-2 text-lk-amber font-bold text-sm uppercase tracking-wider mb-4">
@@ -325,7 +299,6 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="visa-banner-bg rounded-3xl p-8 sm:p-12 lg:p-16 text-white shadow-xl relative overflow-hidden">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
-                    <!-- Bên trái: Tiêu đề Banner -->
                     <div class="lg:col-span-5">
                         <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/15 border border-amber-200/40 text-amber-200 text-xs font-bold uppercase tracking-widest mb-4">
                             <i class="fa-solid fa-passport"></i>
@@ -344,7 +317,6 @@
                         </a>
                     </div>
 
-                    <!-- Bên phải: 4 dịch vụ chính -->
                     <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6">
                             <div class="w-12 h-12 rounded-xl bg-amber-400 text-lk-dark flex items-center justify-center text-xl mb-4">
@@ -383,87 +355,87 @@
         </div>
     </section>
 
-    <!-- 7. THƯ VIỆN HOẠT ĐỘNG / DỰ ÁN TIÊU BIỂU (PORTFOLIO) -->
+    <!-- 7. THƯ VIỆN HOẠT ĐỘNG / DỰ ÁN TIÊU BIỂU -->
     <section id="portfolio" class="py-16 md:py-24 bg-lk-cream border-t border-amber-200/60">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-3xl mx-auto mb-14">
-            <span class="inline-block text-xs font-bold uppercase tracking-widest text-lk-orange bg-orange-100 px-3.5 py-1 rounded-full mb-3">Khoảnh khắc thực tế</span>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-lk-dark mb-4">Dự Án &amp; Hoạt Động Tiêu Biểu</h2>
-            <p class="text-gray-600">Những chương trình quy mô, giàu cảm xúc được thực hiện bởi đội ngũ LK Event - Team Building.</p>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-lk-orange bg-orange-100 px-3.5 py-1 rounded-full mb-3">Khoảnh khắc thực tế</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-lk-dark mb-4">Dự Án &amp; Hoạt Động Tiêu Biểu</h2>
+                <p class="text-gray-600">Những chương trình quy mô, giàu cảm xúc được thực hiện bởi đội ngũ LK Event - Team Building.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="group bg-white rounded-2xl overflow-hidden border border-amber-200/70 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="aspect-video overflow-hidden bg-lk-dark">
+                        <img src="LKTravel/a.png"
+                             loading="eager"
+                             decoding="async"
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x450/7C2D12/FFFFFF?text=LK+Event';"
+                             alt="Hội thao & Hội diễn quy mô lớn"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold uppercase text-lk-orange">Sự kiện trong nhà</span>
+                        <h3 class="text-xl font-bold text-lk-dark mt-1 mb-2">Hội thao &amp; Hội diễn quy mô lớn</h3>
+                        <p class="text-sm text-gray-600">Tổ chức chuyên nghiệp cho các doanh nghiệp, cơ quan với hàng trăm thành viên tham gia.</p>
+                    </div>
+                </div>
+
+                <div class="group bg-white rounded-2xl overflow-hidden border border-amber-200/70 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="aspect-video overflow-hidden bg-lk-dark">
+                        <img src="LKTravel/teambuildingsea.png"
+                             loading="eager"
+                             decoding="async"
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x450/D97706/FFFFFF?text=LK+Team+Building';"
+                             alt="Team Building bãi biển - Năng lượng & Bứt phá"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold uppercase text-lk-amber">Ngoài trời</span>
+                        <h3 class="text-xl font-bold text-lk-dark mt-1 mb-2">Team Building bãi biển - Năng lượng &amp; Bứt phá</h3>
+                        <p class="text-sm text-gray-600">Hệ thống trò chơi phao hơi hoành tráng, gắn kết tinh thần đồng đội và nạp đầy năng lượng.</p>
+                    </div>
+                </div>
+
+                <div class="group bg-white rounded-2xl overflow-hidden border border-amber-200/70 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="aspect-video overflow-hidden bg-lk-dark">
+                        <img src="LKTravel/galadinner.png"
+                             loading="eager"
+                             decoding="async"
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x450/7C2D12/FDE047?text=Gala+Dinner+Dang+Cap';"
+                             alt="Gala Dinner - Kết nối, Lan tỏa, Thành công"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold uppercase text-lk-orange">Đêm tiệc &amp; Vinh danh</span>
+                        <h3 class="text-xl font-bold text-lk-dark mt-1 mb-2">Gala Dinner - Kết nối, Lan tỏa, Thành công</h3>
+                        <p class="text-sm text-gray-600">Sân khấu LED rực rỡ, kịch bản ấn tượng cùng các tiết mục biểu diễn và vinh danh cảm xúc.</p>
+                    </div>
+                </div>
+
+                <div class="group bg-white rounded-2xl overflow-hidden border border-amber-200/70 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="aspect-video overflow-hidden bg-lk-dark">
+                        <img src="LKTravel/weddingevent.png"
+                             loading="eager"
+                             decoding="async"
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x450/7C2D12/FFFFFF?text=Wedding+Event';"
+                             alt="Sự kiện cưới & Tiệc ngoài trời"
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold uppercase text-lk-amber">Wedding &amp; Party</span>
+                        <h3 class="text-xl font-bold text-lk-dark mt-1 mb-2">Sự kiện cưới &amp; Tiệc ngoài trời</h3>
+                        <p class="text-sm text-gray-600">Không gian lãng mạn bên bờ biển hoặc sân vườn, được thiết kế chỉn chu theo từng yêu cầu riêng.</p>
+                    </div>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <!-- Mục 1 -->
-            <div class="group bg-white rounded-2xl overflow-hidden border border-amber-200/70 shadow-sm hover:shadow-md transition-shadow">
-                <div class="relative aspect-video overflow-hidden bg-lk-dark">
-                    <img data-bases="a"
-                         data-fallback="a.png"
-                         alt="Hội thao & Hội diễn quy mô lớn"
-                         class="lk-portfolio-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                    <span class="lk-img-status hidden absolute bottom-2 left-2 bg-black/75 text-amber-200 text-[11px] px-2.5 py-1 rounded"></span>
-                </div>
-                <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-lk-orange">Sự kiện trong nhà</span>
-                    <h3 class="text-xl font-bold text-lk-dark mt-1 mb-2">Hội thao &amp; Hội diễn quy mô lớn</h3>
-                    <p class="text-sm text-gray-600">Tổ chức chuyên nghiệp cho các doanh nghiệp, cơ quan với hàng trăm thành viên tham gia.</p>
-                </div>
-            </div>
-
-            <!-- Mục 2 -->
-            <div class="group bg-white rounded-2xl overflow-hidden border border-amber-200/70 shadow-sm hover:shadow-md transition-shadow">
-                <div class="relative aspect-video overflow-hidden bg-lk-dark">
-                    <img data-bases="teambuildingsea,team-building-sea,teambuilding_sea"
-                         data-fallback="teambuildingsea.png"
-                         alt="Team Building bãi biển - Năng lượng & Bứt phá"
-                         class="lk-portfolio-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                    <span class="lk-img-status hidden absolute bottom-2 left-2 bg-black/75 text-amber-200 text-[11px] px-2.5 py-1 rounded"></span>
-                </div>
-                <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-lk-amber">Ngoài trời</span>
-                    <h3 class="text-xl font-bold text-lk-dark mt-1 mb-2">Team Building bãi biển - Năng lượng &amp; Bứt phá</h3>
-                    <p class="text-sm text-gray-600">Hệ thống trò chơi phao hơi hoành tráng, gắn kết tinh thần đồng đội và nạp đầy năng lượng.</p>
-                </div>
-            </div>
-
-            <!-- Mục 3 -->
-            <div class="group bg-white rounded-2xl overflow-hidden border border-amber-200/70 shadow-sm hover:shadow-md transition-shadow">
-                <div class="relative aspect-video overflow-hidden bg-lk-dark">
-                    <img data-bases="galadinner,gala-dinner,gala_dinner"
-                         data-fallback="gala.png"
-                         alt="Gala Dinner - Kết nối, Lan tỏa, Thành công"
-                         class="lk-portfolio-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                    <span class="lk-img-status hidden absolute bottom-2 left-2 bg-black/75 text-amber-200 text-[11px] px-2.5 py-1 rounded"></span>
-                </div>
-                <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-lk-orange">Đêm tiệc &amp; Vinh danh</span>
-                    <h3 class="text-xl font-bold text-lk-dark mt-1 mb-2">Gala Dinner - Kết nối, Lan tỏa, Thành công</h3>
-                    <p class="text-sm text-gray-600">Sân khấu LED rực rỡ, kịch bản ấn tượng cùng các tiết mục biểu diễn và vinh danh cảm xúc.</p>
-                </div>
-            </div>
-
-            <!-- Mục 4 -->
-            <div class="group bg-white rounded-2xl overflow-hidden border border-amber-200/70 shadow-sm hover:shadow-md transition-shadow">
-                <div class="relative aspect-video overflow-hidden bg-lk-dark">
-                    <img data-bases="weddingevent,wedding-event,wedding_event"
-                         data-fallback="weddingevent.png"
-                         alt="Sự kiện cưới & Tiệc ngoài trời"
-                         class="lk-portfolio-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                    <span class="lk-img-status hidden absolute bottom-2 left-2 bg-black/75 text-amber-200 text-[11px] px-2.5 py-1 rounded"></span>
-                </div>
-                <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-lk-amber">Wedding &amp; Party</span>
-                    <h3 class="text-xl font-bold text-lk-dark mt-1 mb-2">Sự kiện cưới &amp; Tiệc ngoài trời</h3>
-                    <p class="text-sm text-gray-600">Không gian lãng mạn bên bờ biển hoặc sân vườn, được thiết kế chỉn chu theo từng yêu cầu riêng.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<!-- 8. KHU VỰC LIÊN HỆ & FOOTER -->
+    <!-- 8. KHU VỰC LIÊN HỆ & FOOTER -->
     <section id="contact" class="hero-bg text-white py-16 md:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-                <!-- Cột trái: CTA lớn & Thông tin liên hệ -->
                 <div class="lg:col-span-6">
                     <span class="inline-block text-xs font-bold uppercase tracking-widest text-amber-300 bg-white/10 px-3.5 py-1 rounded-full mb-4">Liên hệ hợp tác</span>
                     <h2 class="text-3xl sm:text-4xl font-black leading-tight mb-4">
@@ -496,7 +468,6 @@
                     </div>
                 </div>
 
-                <!-- Cột phải: Form đăng ký tư vấn nhanh -->
                 <div class="lg:col-span-6">
                     <div class="bg-white text-gray-800 rounded-3xl p-7 sm:p-9 shadow-2xl">
                         <h3 class="text-2xl font-extrabold text-lk-dark mb-2">Đăng ký tư vấn nhanh</h3>
@@ -545,7 +516,6 @@
         </div>
     </section>
 
-    <!-- Footer bản quyền -->
     <footer class="bg-[#1F0404] text-amber-100/70 py-8 border-t border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
             <div class="flex items-center gap-2">
@@ -560,7 +530,6 @@
         </div>
     </footer>
 
-    <!-- Modal xác nhận gửi form thành công -->
     <div id="success-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm px-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-8 text-center shadow-2xl border border-amber-100">
             <div class="w-16 h-16 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-3xl mx-auto mb-5">
@@ -637,48 +606,5 @@
             }
         });
     </script>
-<script>
-(function () {
-    const folders = ['LKTravel', 'LK%20Travel', './LKTravel', './LK%20Travel', '../LKTravel', '../LK%20Travel'];
-    const exts = ['png', 'jpg', 'jpeg', 'webp', 'PNG', 'JPG'];
-
-    document.querySelectorAll('img.lk-portfolio-img').forEach((img) => {
-        const bases = (img.dataset.bases || '').split(',').map(s => s.trim()).filter(Boolean);
-        const candidates = [];
-
-        for (const folder of folders) {
-            for (const base of bases) {
-                for (const ext of exts) {
-                    candidates.push(`${folder}/${base}.${ext}`);
-                }
-            }
-        }
-
-        let idx = 0;
-        const statusEl = img.parentElement.querySelector('.lk-img-status');
-
-        function tryNext() {
-            if (idx < candidates.length) {
-                img.src = candidates[idx++];
-            } else {
-                img.onerror = null;
-                if (img.dataset.fallback) img.src = img.dataset.fallback;
-                if (statusEl) {
-                    statusEl.textContent = `Không tìm thấy ảnh cho: ${bases.join(' / ')}`;
-                    statusEl.classList.remove('hidden');
-                }
-            }
-        }
-
-        img.onload = function () {
-            if (statusEl && !img.src.includes('placehold.co')) {
-                statusEl.classList.add('hidden');
-            }
-        };
-        img.onerror = tryNext;
-        tryNext();
-    });
-})();
-</script>
 </body>
 </html>
