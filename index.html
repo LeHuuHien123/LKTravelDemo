@@ -459,7 +459,184 @@
         </div>
     </div>
 </section>
+<!-- 8. KHU VỰC LIÊN HỆ & FOOTER -->
+    <section id="contact" class="hero-bg text-white py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Cột trái: CTA lớn & Thông tin liên hệ -->
+                <div class="lg:col-span-6">
+                    <span class="inline-block text-xs font-bold uppercase tracking-widest text-amber-300 bg-white/10 px-3.5 py-1 rounded-full mb-4">Liên hệ hợp tác</span>
+                    <h2 class="text-3xl sm:text-4xl font-black leading-tight mb-4">
+                        <span class="gold-text-gradient">"Anh cùng trải nghiệm - Khách cùng hạnh phúc"</span>
+                    </h2>
+                    <p class="text-amber-50/90 text-base leading-relaxed mb-8">
+                        Hãy để <strong>LK Travel &amp; Events</strong> đồng hành cùng bạn trong sự kiện, chuyến du lịch hoặc thủ tục Visa - Passport sắp tới. Đội ngũ tư vấn luôn sẵn sàng lắng nghe và lên phương án tối ưu nhất!
+                    </p>
 
+                    <div class="space-y-4">
+                        <a href="tel:0859505456" class="flex items-center gap-4 p-4 rounded-2xl bg-white/10 border border-amber-400/30 hover:bg-white/15 transition-colors">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-lk-gold to-lk-orange flex items-center justify-center text-white text-xl shrink-0">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-amber-200 uppercase font-semibold tracking-wider">Hotline hỗ trợ 24/7</p>
+                                <p class="text-2xl font-black tracking-wide text-white">0859505456</p>
+                            </div>
+                        </a>
+
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/5 border border-white/10">
+                            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-amber-300 text-xl shrink-0">
+                                <i class="fa-solid fa-briefcase"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-amber-200 uppercase font-semibold tracking-wider">Lĩnh vực hoạt động</p>
+                                <p class="text-sm sm:text-base font-medium text-white">Event • Team Building • Travel • Vé Máy Bay • Visa - Passport</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột phải: Form đăng ký tư vấn nhanh -->
+                <div class="lg:col-span-6">
+                    <div class="bg-white text-gray-800 rounded-3xl p-7 sm:p-9 shadow-2xl">
+                        <h3 class="text-2xl font-extrabold text-lk-dark mb-2">Đăng ký tư vấn nhanh</h3>
+                        <p class="text-sm text-gray-500 mb-6">Để lại thông tin, LK sẽ liên hệ lại với bạn trong thời gian sớm nhất.</p>
+
+                        <form id="contact-form" class="space-y-4">
+                            <div>
+                                <label for="fullName" class="block text-sm font-semibold text-gray-700 mb-1.5">Họ và tên <span class="text-red-500">*</span></label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="Nhập họ tên của bạn"
+                                       class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-lk-amber focus:border-lk-amber outline-none transition-all text-sm">
+                            </div>
+
+                            <div>
+                                <label for="phone" class="block text-sm font-semibold text-gray-700 mb-1.5">Số điện thoại <span class="text-red-500">*</span></label>
+                                <input type="tel" id="phone" name="phone" required placeholder="Ví dụ: 0859xxxxxx"
+                                       class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-lk-amber focus:border-lk-amber outline-none transition-all text-sm">
+                            </div>
+
+                            <div>
+                                <label for="service" class="block text-sm font-semibold text-gray-700 mb-1.5">Dịch vụ quan tâm</label>
+                                <select id="service" name="service"
+                                        class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-lk-amber focus:border-lk-amber outline-none transition-all text-sm bg-white">
+                                    <option value="Team Building & Sự kiện">Tổ chức Sự kiện &amp; Team Building</option>
+                                    <option value="Du lịch & Vé máy bay">Dịch vụ Du lịch, Khách sạn &amp; Vé máy bay</option>
+                                    <option value="Visa & Passport">Dịch vụ Visa - Passport &amp; Du học</option>
+                                    <option value="Sự kiện cưới">Sự kiện cưới chuyên nghiệp</option>
+                                    <option value="Khác">Tư vấn dịch vụ khác</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="note" class="block text-sm font-semibold text-gray-700 mb-1.5">Ghi chú / Yêu cầu thêm</label>
+                                <textarea id="note" name="note" rows="3" placeholder="Số lượng khách dự kiến, thời gian, địa điểm..."
+                                          class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-lk-amber focus:border-lk-amber outline-none transition-all text-sm resize-none"></textarea>
+                            </div>
+
+                            <button type="submit"
+                                    class="w-full bg-gradient-to-r from-lk-orange to-lk-amber hover:from-lk-brown hover:to-lk-orange text-white font-bold py-3.5 rounded-xl shadow-md transition-all text-base flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Gửi yêu cầu tư vấn</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer bản quyền -->
+    <footer class="bg-[#1F0404] text-amber-100/70 py-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+            <div class="flex items-center gap-2">
+                <span class="font-black text-amber-400 italic text-lg">LK</span>
+                <span>© 2026 LK Travel &amp; Events. Bảo lưu mọi quyền.</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="#home" class="hover:text-amber-300 transition-colors">Trang chủ</a>
+                <a href="#services" class="hover:text-amber-300 transition-colors">Dịch vụ</a>
+                <a href="tel:0859505456" class="text-amber-300 font-semibold hover:text-white transition-colors">0859505456</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal xác nhận gửi form thành công -->
+    <div id="success-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm px-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-8 text-center shadow-2xl border border-amber-100">
+            <div class="w-16 h-16 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-3xl mx-auto mb-5">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h4 class="text-2xl font-extrabold text-lk-dark mb-2">Gửi yêu cầu thành công!</h4>
+            <p class="text-gray-600 text-sm mb-6" id="modal-message">
+                Cảm ơn bạn đã quan tâm đến dịch vụ của LK Travel &amp; Events. Chúng tôi sẽ liên hệ lại qua số điện thoại bạn cung cấp trong thời gian sớm nhất.
+            </p>
+            <button id="close-modal-btn" class="w-full bg-lk-orange hover:bg-lk-brown text-white font-bold py-3 rounded-xl transition-colors">
+                Đóng thông báo
+            </button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', function () {
+                    mobileMenu.classList.toggle('hidden');
+                });
+                mobileLinks.forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            const contactForm = document.getElementById('contact-form');
+            const successModal = document.getElementById('success-modal');
+            const modalMessage = document.getElementById('modal-message');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+
+            if (contactForm && successModal) {
+                contactForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    const fullName = document.getElementById('fullName').value.trim();
+                    const service = document.getElementById('service').value;
+                    modalMessage.textContent = `Cảm ơn ${fullName || 'bạn'} đã đăng ký tư vấn dịch vụ "${service}". Đội ngũ LK Travel & Events sẽ sớm liên hệ lại qua số điện thoại bạn cung cấp!`;
+                    successModal.classList.remove('hidden');
+                    successModal.classList.add('flex');
+                    contactForm.reset();
+                });
+
+                const closeModal = function () {
+                    successModal.classList.add('hidden');
+                    successModal.classList.remove('flex');
+                };
+                closeModalBtn.addEventListener('click', closeModal);
+                successModal.addEventListener('click', function (e) {
+                    if (e.target === successModal) closeModal();
+                });
+            }
+
+            const heroVideo = document.getElementById('hero-bg-video');
+            if (heroVideo) {
+                const forceLoopPlay = () => {
+                    heroVideo.loop = true;
+                    heroVideo.muted = true;
+                    heroVideo.play().catch(() => {});
+                };
+                heroVideo.addEventListener('ended', () => {
+                    heroVideo.currentTime = 0;
+                    forceLoopPlay();
+                });
+                document.addEventListener('visibilitychange', () => {
+                    if (!document.hidden) forceLoopPlay();
+                });
+                forceLoopPlay();
+            }
+        });
+    </script>
 <script>
 (function () {
     const folders = ['LKTravel', 'LK%20Travel', './LKTravel', './LK%20Travel', '../LKTravel', '../LK%20Travel'];
