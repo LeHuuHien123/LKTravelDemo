@@ -518,26 +518,26 @@
                     const service = document.getElementById('service').value;
                     const formData = new FormData(contactForm);
 
-                    formData.delete('_captcha');
-                    formData.delete('_template');
-
                     if (submitBtn) submitBtn.disabled = true;
                     if (btnText) btnText.textContent = 'Đang gửi...';
 
                     try {
-                        const res = await fetch('https://formspree.io/f/fe12ad04a2bc27e6a091c170d9ef93e2 ', {
+                        const res = await fetch('https://formsubmit.co/ajax/fe12ad04a2bc27e6a091c170d9ef93e2', {
                             method: 'POST',
                             headers: { 'Accept': 'application/json' },
                             body: formData
                         });
                         const data = await res.json();
+                        const msg = data && data.message ? String(data.message) : '';
+                        const needsActivation = /activation|activate/i.test(msg);
 
-                        if (res.ok) {
+                        if (res.ok && (data.success === true || data.success === 'true') && !needsActivation) {
                             openModal(`Cảm ơn ${fullName || 'bạn'} đã đăng ký tư vấn dịch vụ "${service}". Đội ngũ LK Travel & Events sẽ sớm liên hệ lại qua số điện thoại bạn cung cấp!`);
                             contactForm.reset();
+                        } else if (needsActivation) {
+                            openModal('FormSubmit đã gửi mail kích hoạt tới lkevent12122026@gmail.com. Hãy mở hộp thư (kiểm tra cả Spam/Quảng cáo) và bấm Activate Form rồi gửi lại.');
                         } else {
-                            const errMsg = data && data.errors ? data.errors.map(err => err.message).join(', ') : '';
-                            openModal(errMsg || 'Chưa gửi được yêu cầu. Vui lòng thử lại hoặc gọi hotline 0859505456.');
+                            openModal(msg || 'Chưa gửi được mail. Kiểm tra lại email hoặc xác nhận kích hoạt FormSubmit.');
                         }
                     } catch (err) {
                         openModal('Không thể kết nối máy chủ gửi form, vui lòng thử lại.');
